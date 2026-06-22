@@ -2,9 +2,18 @@
   "name": "conduit",
   "version": "0.0.1",
   "description": "ClojureScript and re-frame codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the RealWorld spec and API.",
+  "keywords": [
+    "clojure",
+    "clojurescript",
+    "re-frame",
+    "reagent",
+    "realworld",
+    "shadow-cljs",
+    "learning-project"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/jacekschae/conduit"
+    "url": "https://github.com/spleen1334/conduit.git"
   },
   "author": {
     "name": "Jacek Schae",
